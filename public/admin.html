@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إدارة بنك الأسئلة</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Lalezar&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<style>
+.adm{max-width:960px;margin:0 auto;padding:12px 12px 60px;display:grid;gap:12px}
+.qrow{display:grid;gap:6px;padding:10px;border-radius:12px;background:#0c1238;border:1px solid var(--line)}
+.qrow.off{opacity:.5}
+.qrow .t{font-weight:700;overflow-wrap:anywhere}
+.cl{display:grid;gap:6px}
+.cl button{display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:start;min-height:48px;padding:6px 12px;border-radius:12px;border:1.5px solid var(--line);background:#0c1238;cursor:pointer}
+.cl button[aria-pressed=true]{border-color:var(--gold);background:#1b1a3d}
+.two{display:grid;gap:12px}@media(min-width:800px){.two{grid-template-columns:320px 1fr}}
+</style>
+</head>
+<body>
+<div class="adm" id="root"></div>
+<div id="toasts"></div>
+<script src="/admin.js"></script>
+</body>
+</html>
