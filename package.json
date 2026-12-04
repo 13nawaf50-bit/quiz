@@ -1,0 +1,14 @@
+{
+  "name": "tahaddi-al-maalumat",
+  "version": "1.0.0",
+  "description": "لعبة مسابقة معلومات جماعية مباشرة بين فريقين",
+  "private": true,
+  "type": "commonjs",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --no-warnings server/index.js",
+    "test": "node --no-warnings test/smoke.mjs",
+    "check": "node test/check-bank.js",
+    "seed:merge": "node --no-warnings server/seed.js --merge"
+  }
+}
